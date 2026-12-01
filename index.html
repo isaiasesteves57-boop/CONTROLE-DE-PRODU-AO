@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1628">
+<meta name="description" content="Registre tudo o que você produz usando fotografias. Funciona offline, dados somente no seu aparelho.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Memória">
+<title>Memória de Produção</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="banner-atualizacao" class="banner-topo" hidden>
+  Nova versão disponível.
+  <button id="btn-atualizar" class="mini">ATUALIZAR</button>
+</div>
+<main id="app" aria-live="polite"></main>
+<div id="toast" role="status" hidden></div>
+<div id="modal" hidden></div>
+<div id="carregando" hidden><div class="spinner"></div><p id="carregando-txt">Analisando…</p></div>
+<noscript><p style="padding:20px;color:#fff">Ative o JavaScript para usar o aplicativo.</p></noscript>
+<script src="js/db.js"></script>
+<script src="js/vision.js"></script>
+<script src="js/backup.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
